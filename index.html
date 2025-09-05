@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Hail Car & Rental Solutions</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+
+        .body {
+            font-family: sans-serif;
+            font-size: medium;
+        }
+
+        .logo img {
+            position: fixed;   /* keeps it at the top */
+      top: 0;
+      left: 0;
+      width: 100px;
+      text-align: center;
+      background: white; /* optional: makes sure text/images are readable */
+      z-index: 1000;     /* keeps it above other items */
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+      height: 80px;  
+      margin-top: 10px;
+            
+        }
+
+        .product_labels {
+            position: relative;      /* takes it out of normal flow */
+            top: 50%;               /* move halfway down */
+    left: 50%;              /* move halfway across */
+    transform: translate(-50%, -50%); /* adjust back to true center */
+    text-align: center;
+            padding-inline-end: 10px;
+            background-size: 20px;
+            padding: 10px 20px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 100px;
+        }
+
+        .card {
+            width: 325px;
+            background-color: rgba(227, 239, 250, 0.825);
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0px 2px 4px;
+            rgba(0, 0, 0, 0.2);
+            margin: 20px;
+        }
+
+        .card img {
+            width: 325px;
+            height: auto;
+        }
+
+        .card-content {
+            padding: 16px;
+        }
+
+        .card-content h3 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .card-content p {
+            color: #666;
+            font-size: 15px;
+            line-height: 25px;
+        }
+
+        .card-content .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            color: azure;
+            background-color: #363333;
+            text-decoration: none;
+            border-radius: 18px;
+            margin-top: 16px;
+            align-content: start;
+        }
+
+        h1 {
+            border: 3px solid;
+            padding: 20px;
+            display: inline-block;
+            border-radius: 15px;
+            align-content: center;
+            margin-left: 550px;
+
+        }
+
+        .logo {
+
+            width: 220px;
+            height: auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            line-height: 25px;
+        }
+
+        .navItems {
+            
+            display: flex;
+            justify-content: space-around;
+            text-decoration: none;
+        }
+        .product_labels {
+            background-color: rgb(193, 205, 218);
+            
+        }
+
+    </style>
+
+</head>
+
+<body style="background-color: whitesmoke">
+    <nav class="navbar">
+        <div class="navdiv"> 
+            <h1>All Hail Car & Rental Solutions</h1>
+            <div class="logo">
+                <img src="images/Logo_final.png"></a>
+            </div>
+            <div>
+                <nav class="navItems">
+                    <a href="images/about:review:feature.pdf">
+                        <p>AboutUs</p>
+                    </a>
+                    <a href="images/about:review:feature.pdf">
+                        <p>Reviews</p>
+                    </a>
+                    <a href="images/about:review:feature.pdf">
+                        <p>GetInTouch</p>
+                    </a>
+
+
+                </nav>
+            </div>
+        </div>
+    </nav>
+
+    <div>
+        <h2 class="product_labels">Products</h2>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="images/suzuki.jpg">
+            <div class="card-content">
+                <H3>Small Cars</H3>
+                <p>Small Car – Our small car category offers a compact, fuel-efficient vehicle that’s perfect for city
+                    driving and short journeys.
+                    With seating for up to 4 passengers and space for light luggage,
+                    it’s an economical choice for travelers who value convenience and affordability.</p>
+                <a href=" " class="btn">Read More</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/ Mahindra  copy.png">
+            <div class="card-content">
+                <H3>SUV's & Sedan's</H3>
+                <p>Sedan & SUV – Our sedan and SUV categories are designed to meet a variety of travel needs, from
+                    business trips to family adventures.
+                    Sedans offer comfort, efficiency, and style for up to 5 passengers with ample luggage space, while
+                    SUVs provide added room, versatility, and seating for larger groups of up to 7.
+                    Whether you need a smooth city drive or a spacious vehicle for long journeys,
+                    these options ensure reliability and comfort every step of the way..</p>
+                <a href=" " class="btn">Read More</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/Mecedes 2.jpg">
+            <div class="card-content">
+                <H3>Luxury Options</H3>
+                <p>Luxury Car – Our luxury category offers premium vehicles that combine elegance, advanced features,
+                    and superior performance.
+                    With refined interiors, cutting-edge technology, and exceptional comfort, these cars are ideal for
+                    executive travel, special occasions, or anyone seeking a first-class driving experience.
+                    Perfect for making every journey as memorable as the destination.</p>
+                <a href=" " class="btn">Read More</a>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
